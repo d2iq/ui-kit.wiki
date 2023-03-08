@@ -1,3 +1,5 @@
+We're thrilled to be an open-source project and we can't wait to see you what you contribute!
+
 ## Contribution Guide
 Please review the [contributing documentation](https://github.com/dcos-labs/ui-kit/blob/main/CONTRIBUTING.md) beforehand for more details on contributing to the project. 
 
