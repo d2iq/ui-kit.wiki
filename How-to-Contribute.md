@@ -1,4 +1,4 @@
-## How to Contribute 
+## Contribution Guide
 Please review the [contributing documentation](https://github.com/dcos-labs/ui-kit/blob/main/CONTRIBUTING.md) beforehand for more details on contributing to the project. 
 
 #### Steps to Contribute:
